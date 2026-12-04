@@ -111,14 +111,17 @@ main {
 .badge-free {
   display: none;
   align-items: center;
+  justify-content: center;
   gap: 0.35rem;
-  padding: 0.3rem 0.7rem;
+  /* Same height as the .btn--sm header CTA beside it, so the pair sits flush. */
+  min-height: 2.65rem;
+  padding: 0.3rem 0.9rem;
   border-radius: var(--radius-pill);
   background: #ecfdf5;
   border: 1px solid rgba(0, 106, 96, 0.15);
   color: var(--secondary);
-  font-size: 0.68rem;
-  font-weight: 600;
+  font-size: 0.78rem;
+  font-weight: 700;
 }
 
 .badge-free__dot {
