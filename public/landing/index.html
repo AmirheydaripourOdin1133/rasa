@@ -2,9 +2,11 @@
 <html lang="fa" dir="rtl">
   <head>
     <!--
-      ✳️ تنظیم دامنه: بعد از خرید دامنه، همه‌جا فقط عبارت YOUR-DOMAIN را با دامنهٔ واقعی
-      جایگزین کنید (در همین فایل ۳ مورد است: og:url، og:image و لینک اپ در باکس دریافت).
-      ساختار پیشنهادی:  rasa-*.ir = همین لندینگ   |   app.rasa-*.ir = اپ PWA
+      ✳️ آدرس‌های فعلی (استقرار روی Cloudflare Workers):
+         لندینگ: https://hamrah-darman.amir-h-heydaripour22.workers.dev/landing/
+         اپ PWA: https://hamrah-darman.amir-h-heydaripour22.workers.dev/
+      بعد از خرید دامنه، لینک‌های اپ و متاتگ‌های og در همین فایل را با دامنهٔ واقعی
+      به‌روزرسانی کنید. ساختار پیشنهادی:  rasa-*.ir = همین لندینگ   |   app.rasa-*.ir = اپ PWA
     -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -29,14 +31,14 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fa_IR" />
-    <meta property="og:url" content="https://YOUR-DOMAIN.ir/" />
+    <meta property="og:url" content="https://hamrah-darman.amir-h-heydaripour22.workers.dev/landing/" />
     <meta property="og:site_name" content="رَسا | RASA" />
     <meta property="og:title" content="رَسا | RASA — همراه بالینی مسیر رهایی و بهبودی" />
     <meta
       property="og:description"
       content="دستیار امن، بی‌قضاوت و علمی برای پایش و تثبیت درمان آگونیست‌های اپیوئیدی همراه با تیم درمان — بدون سرور، بدون تبلیغات و کاملاً رایگان."
     />
-    <meta property="og:image" content="https://YOUR-DOMAIN.ir/logo.png" />
+    <meta property="og:image" content="https://hamrah-darman.amir-h-heydaripour22.workers.dev/landing/logo.png" />
     <meta name="twitter:card" content="summary" />
 
     <script defer src="js/main.js"></script>
@@ -48,7 +50,7 @@
 
     <header class="site-header" id="site-header">
       <div class="container header-inner">
-        <a class="brand" href="/" aria-label="رَسا — صفحه اصلی">
+        <a class="brand" href="./" aria-label="رَسا — صفحه اصلی">
           <img class="brand__logo" src="logo.png" alt="" width="44" height="44" />
           <span class="brand__text">
             <span class="brand__name">رَسا <span class="brand__en">| RASA</span></span>
@@ -609,16 +611,16 @@
 
             <div class="download__actions">
               <!--
-                ✳️ لینک اپ: بعد از خرید دامنه، YOUR-DOMAIN را جایگزین کنید.
+                ✳️ لینک اپ: آدرس اصلی وب‌اپلیکیشن (PWA) روی Cloudflare Workers.
                 (اپ فعلاً PWA است: نصب مستقیم از مرورگر روی اندروید/آیفون/دسکتاپ.)
                 ساخت APK (TWA با Bubblewrap/PWABuilder) در نقشهٔ راه است؛ پس از انتشار
                 نسخهٔ نصبی واقعی، دکمهٔ APK را کنار همین دکمه اضافه کنید.
               -->
-              <a class="btn btn--mint btn--lg" href="https://app.YOUR-DOMAIN.ir/" target="_blank" rel="noopener">
+              <a class="btn btn--mint btn--lg" href="https://hamrah-darman.amir-h-heydaripour22.workers.dev/" target="_blank" rel="noopener">
                 <span class="icon" aria-hidden="true">open_in_browser</span>
                 ورود و نصب مستقیم اپلیکیشن (اندروید، آیفون و کامپیوتر)
               </a>
-              <a class="btn btn--light btn--lg" href="#features">
+              <a class="btn btn--light btn--lg" href="https://hamrah-darman.amir-h-heydaripour22.workers.dev/" target="_blank" rel="noopener">
                 <span class="icon" aria-hidden="true">get_app</span>
                 بدون ثبت‌نام — مستقیم در مرورگر امتحان کنید
               </a>
@@ -643,7 +645,6 @@
               دستیار هوشمند و خصوصی درمان آگونیست اپیوئیدی (متادون، بوپرنورفین و شربت تریاک). ساخته‌شده با رویکرد
               احترام به کرامت انسانی، امنیت مطلق داده‌ها و پایبندی درمان‌محور بدون قضاوت.
             </p>
-            <p class="footer-col__version">نسخه عمومی ۲.۴ — متن‌باز و رایگان</p>
           </section>
 
           <section class="footer-col">
@@ -694,15 +695,17 @@
         </div>
 
         <div class="site-footer__bottom">
-          <p>
-            تمامی حقوق این سامانه متعلق به جامعه بیماران در مسیر بهبودی و فعالان کاهش آسیب است. بازتولید آزاد با ذکر
-            هدف خیرخواهانه.
-          </p>
-          <ul>
-            <li><a href="#privacy">شیوه‌نامه محرمانگی</a></li>
-            <li><a href="#showcase">کالیبراسیون و انطباق</a></li>
-            <li><a href="#about">تماس با توسعه‌دهندگان</a></li>
-          </ul>
+          <p>حقوق این سامانه متعلق به بیماران در مسیر بهبودی و فعالان کاهش آسیب است. بازتولید آزاد با ذکر هدف خیرخواهانه.</p>
+          <div class="dev-sign">
+            <span class="icon dev-sign__icon" aria-hidden="true">code</span>
+            <span class="dev-sign__label">طراحی و توسعه</span>
+            <a class="dev-sign__name" href="https://wp-amir.ir/" target="_blank" rel="noopener noreferrer" dir="ltr">Amir Heydaripour</a>
+            <span class="dev-sign__sep" aria-hidden="true"></span>
+            <a class="dev-sign__contact" href="https://wp-amir.ir/" target="_blank" rel="noopener noreferrer">
+              <span class="icon" aria-hidden="true">contact_support</span>
+              تماس با توسعه‌دهندگان
+            </a>
+          </div>
         </div>
       </div>
     </footer>

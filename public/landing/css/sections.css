@@ -1699,17 +1699,6 @@ main {
   font-size: 1.1rem;
 }
 
-.footer-col__version {
-  display: inline-block;
-  margin-top: 0.6rem;
-  padding: 0.3rem 0.65rem;
-  border-radius: 0.5rem;
-  background: var(--surface-highest);
-  color: var(--on-surface-variant);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
 .crisis-list {
   display: grid;
   gap: 0.4rem;
@@ -1774,11 +1763,83 @@ main {
   color: var(--on-surface-variant);
 }
 
-.site-footer__bottom ul {
-  display: flex;
+/* Developer signature chip — sits opposite the copyright line and reuses
+   the same chip language as the header toggle (white pill, hairline, shadow-1). */
+.site-footer__bottom .dev-sign {
+  display: inline-flex;
+  flex: none; /* keep the signature on one line next to the copyright text */
   flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 0.4rem 0.9rem;
+  gap: 0.4rem 0.65rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  border: 1px solid rgba(0, 54, 68, 0.12);
+  box-shadow: var(--shadow-1);
+}
+
+.site-footer__bottom .dev-sign__icon {
+  color: var(--secondary);
+  font-size: 1.05rem;
+}
+
+.site-footer__bottom .dev-sign__label {
+  color: var(--on-surface-variant);
+  font-weight: 600;
+}
+
+.site-footer__bottom a.dev-sign__name {
+  color: var(--secondary);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  transition: color 0.2s var(--ease);
+}
+
+.site-footer__bottom a.dev-sign__name:hover,
+.site-footer__bottom a.dev-sign__name:focus-visible {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  text-decoration-color: rgba(0, 106, 96, 0.4);
+}
+
+.site-footer__bottom .dev-sign__sep {
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 50%;
+  background: var(--outline-variant);
+}
+
+.site-footer__bottom a.dev-sign__contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--on-surface-variant);
+  font-weight: 600;
+  transition: color 0.2s var(--ease);
+}
+
+.site-footer__bottom a.dev-sign__contact .icon {
+  color: var(--secondary);
+  font-size: 1rem;
+}
+
+.site-footer__bottom a.dev-sign__contact:hover,
+.site-footer__bottom a.dev-sign__contact:focus-visible {
+  color: var(--primary);
+}
+
+.site-footer__bottom a.dev-sign__contact:hover .icon,
+.site-footer__bottom a.dev-sign__contact:focus-visible .icon {
+  color: var(--teal);
+}
+
+/* On phones the chip stacks into two tidy centered rows, so the dot has no place. */
+@media (max-width: 767px) {
+  .site-footer__bottom .dev-sign__sep {
+    display: none;
+  }
 }
 
 .site-footer__bottom a {
@@ -1809,10 +1870,6 @@ main {
   .footer-col__links a,
   .site-footer__bottom {
     font-size: 0.875rem;
-  }
-
-  .footer-col__version {
-    font-size: 0.8125rem;
   }
 }
 
